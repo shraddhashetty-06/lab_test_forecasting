@@ -1,0 +1,20 @@
+dataset:
+  raw_csv: data/raw/diabetic_data.csv
+  patient_id_col: patient_nbr
+  encounter_col: encounter_id
+  target_col: num_lab_procedures
+  date_col: admit_date
+preprocessing:
+  sequence_length: 30
+  forecast_horizon: 7
+training:
+  batch_size: 128
+  lr: 0.001
+  epochs: 20
+  device: cuda
+model:
+  hidden_size: 64
+  num_layers: 2
+paths:
+  model_dir: results/models
+  figures_dir: results/figures
