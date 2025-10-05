@@ -1,15 +1,17 @@
+# Virtual environment
+venv/
+
+# Data
+data/processed/
+models/
+
 # Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 *.env
-venv/
 *.ipynb_checkpoints
-
-# Data
-data/processed/
-models/
 
 # System
 .DS_Store
